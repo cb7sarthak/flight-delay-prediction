@@ -3,7 +3,9 @@
 ## 📌 Overview
 
 This project is a simple machine learning system that predicts whether a flight will be delayed or on time based on operational features such as airline, origin, destination, and departure time.
+## 📸 Sample Output
 
+![Project Output](output.png)
 ## 🚀 Features
 
 * End-to-end ML pipeline (data → model → prediction)
